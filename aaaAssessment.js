@@ -23,3 +23,32 @@ test('toggles boolean value',()=>{
 });
 
 
+function addItem(Array, item){
+    Array.push(item);
+    return arr;
+}
+test('add items to arr',()=>{
+//Arrange
+const arr=([1,2,3]);
+//Act
+const result=addItem([arr],4);
+//Assert
+expect(result).toBe[1,2,3,4];
+})
+
+
+function removeItem(arr,item){
+    return arr.filter(i => i !==item);
+}
+test('removes item from array',() =>{
+    //Arrange
+    const arr=[4,2,7];
+    //Act
+    const result=removeItem[arr, 2];
+    //Assert
+    expect(result).toEqual[4,7];
+});
+
+
+
+

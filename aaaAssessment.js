@@ -63,5 +63,90 @@ test('returns true for valid password length', () =>{
 });
 
 
+function isValidPassword(password){
+    return password.length >=6;
+}
+test('returns true for valid password length', () =>{
+//Arrange
+const password="friendship";
+//Act
+const result=isInvalidPassword(password);
+//Assert
+expect(results).toBe(true);
+});
+
+
+
+last question
+
+
+function isValidPassword(password){
+    return password.length >=6;
+}   
+test('return false for an empty password', () =>{
+//Arrange
+const password="wisdom";
+//Act
+const result=isValidPassword(password);
+//Assert
+expect(results).toBe(true);
+
+});
+
+
+
+function isValidPassword(password){
+    return password.length >=6;
+}
+test('return false for password more than 32', () =>{
+//Arrange
+const password="textbook";
+//Act
+const result=isValidPassword(password);
+//Assert
+expect(results).toBe(true);
+});
+
+
+
+function isValidPassword(password){
+    return password.length >=6;
+}
+test('return true if password has special characters', () =>{
+//Arrange
+const password="text@book";
+//Act
+const result=isValidPassword(password);
+//Assert
+expect(results).toBe(true);
+});
+
+
+
+function isValidPassword(password){
+    return password.length >=6;
+}
+test('return true if password accepts valid characters', () =>{
+//Arrange
+const password="text@book124";
+//Act
+const result=isValidPassword(password);
+//Assert
+expect(results).toBe(true);
+});
+
+
+
+function isValidPassword(password){
+    return password.length >=6;
+}
+test('return true if password has first letter in uppercase', () =>{
+//Arrange
+const password="text@book";
+//Act
+const result=isValidPassword(password);
+//Assert
+expect(results).toBe(false);
+});
 
 

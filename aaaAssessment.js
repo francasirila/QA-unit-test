@@ -77,7 +77,7 @@ expect(results).toBe(true);
 
 
 
-last question
+//////////////
 
 
 function isValidPassword(password){
@@ -150,3 +150,124 @@ expect(results).toBe(false);
 });
 
 
+///////////////////
+
+function containsWord(sentence,word){
+    return sentence.includes(word);
+}
+test('return true if sentence contains word',() =>{
+    //Arramge
+    const sentence="She has wisdom";
+    const results=containsWord("wisdom");
+    expect(results).toBe(true);
+
+
+});
+function containsWord(sentence,word){
+    return sentence.includes(word);
+}
+test('return true if sentence contains word=>2',() =>{
+    //Arramge
+    const sentence="she is a bright girl";
+    //Act
+    const results=containsWord("2");
+    //Assert
+    expect(results).toBe(false);
+
+
+});
+
+function containsWord(sentence, word) {
+return sentence.includes(word);
+}
+
+test('return true if sentence had more than two words',() =>{
+    //Arrange
+    const sentence="she is a bright girl";
+    //Act
+    const results=containsWord(sentence);
+    //Assert
+    expect(results).toBe(false);
+});
+
+
+function containsWord(sentence, word) {
+return sentence.includes(word);
+}
+test('return true if it contains more than two words ',() =>{
+    //Arramge
+    const sentence="she is a bright girl";
+    //Act
+    const word=containsWord("2");
+    //Assert
+    expect(results).toBe(false);
+});
+
+//////////////////////
+
+function addItem(Array, item){
+    Array.push(item);
+    return arr;
+}
+test('add item to blank arr',()=>{
+//Arrange
+const arr=[];
+//Act
+const result=addItem([arr],4);
+//Assert
+expect(result).toBe[4];
+});
+
+
+
+function addItem(arr,item){
+   array.push(item);
+   return arr;
+}
+test('add an arr as an item to an arr', ()=>{
+//Arrange
+const arr=[6,2,7];
+//Act
+const result=addItem([arr],[5,9,3]);
+//Assert
+expect(result).toBe([6,2,7],[5,9,3])
+});
+
+function addItem(arr,item){
+   array.push(item);
+   return arr;
+}
+test('gives an error when a string is added to an array',()=>{
+//Arrange
+const arr="cat";
+//Act
+const result=addItem(arr);
+//Assert
+expect(result).toBe(error)
+});
+
+function addItem(arr,item){
+   array.push(item);
+   return arr;
+}
+test('adds an item to an empty arr',()=>{
+//Arrange
+const arr=[2,3,4];
+//Act
+const result=addItem(arr,2,3,4);
+//Assert
+expect(result).toBe(2,3,4)
+});
+
+function addItem(arr,item){
+   array.push(item);
+   return arr;
+}
+test('add a string array to an array',()=>{
+//Arrange
+const arr=["cat","dog"];
+//Act
+const result=addItem(arr,"mouse");
+//Assert
+expect(result).toBe(["cat","dog","mouse"])
+});

@@ -50,5 +50,18 @@ test('removes item from array',() =>{
 });
 
 
+function isInvalidPassword(paswword){
+    return isInvalidPassword.length>=6;
+}
+test('returns true for valid password length', () =>{
+    //Arrange
+    const password="fries";
+    //Act
+    const result=isInvalidPassword(password);
+    //Assert
+    expect(result).toBe(false);
+});
+
+
 
 
